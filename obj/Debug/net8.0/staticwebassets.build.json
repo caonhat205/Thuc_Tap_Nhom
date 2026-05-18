@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "MDX/8Ltja+VO/MFr/SgDjbNkTG3QrLMWg6A9TaJZaYQ=",
+  "Source": "BaseCore.APIService",
+  "BasePath": "_content/BaseCore.APIService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
